@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polymarket-httpx-fix"
+version = "0.1.0"
+description = "Patches httpx to fix Polymarket API JSON compatibility issues"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Johnny", email = "your.email@example.com"}
+]
+keywords = ["polymarket", "httpx", "json", "api", "fix", "patch"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "httpx>=0.23.0",
+    "py-clob-client>=0.0.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/polymarket-httpx-fix"
+Issues = "https://github.com/yourusername/polymarket-httpx-fix/issues"
+Repository = "https://github.com/yourusername/polymarket-httpx-fix"
+
+[project.scripts]
+polymarket-httpx-patch = "polymarket_httpx_fix.patch:apply_patch"
